@@ -6,7 +6,6 @@ Hello World program in R.
 
 # Development Environment
 
-{Describe the tools that you used to develop the software}
 I'm using a basic print statement
 
 I'm using the R programming language
