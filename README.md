@@ -2,7 +2,7 @@
 
 Hello World program in R.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://youtu.be/lM5CWmIFemU)
 
 # Development Environment
 
@@ -13,5 +13,5 @@ Hello World program in R.
 # Useful Websites
 
 {Make a list of websites that you found helpful in this project}
-* [Web Site Name](https://www.r-project.org/other-docs.html)
-* [Web Site Name](https://www.w3schools.com/r/)
+* [R Webpage](https://www.r-project.org/other-docs.html)
+* [W3Schools](https://www.w3schools.com/r/)
